@@ -34,3 +34,9 @@ const resolvePath = (path: string) => {
   return base ? `${base}/${path}` : path
 }
 </script>
+
+<style>
+.el-menu--horizontal {
+    height:40px;
+}
+</style>

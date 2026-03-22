@@ -1,8 +1,10 @@
 <template>
+  <el-scrollbar height="40px">
     <el-menu :default-active="activeIndex" class="el-menu-demo" mode="horizontal" @select="handleSelect">
-        <MenuRenderer :menu-list="menuRoutes" />
+      <MenuRenderer :menu-list="menuRoutes" />
     </el-menu>
-    <router-view />
+  </el-scrollbar>
+  <router-view />
 </template>
 
 <script lang="ts" setup>

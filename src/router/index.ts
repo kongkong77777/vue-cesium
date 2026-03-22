@@ -11,13 +11,19 @@ const routes: RouteRecordRaw[] = [
   {
     path: '/example',
     name: 'Example',
-    meta: { title: '示例', icon: 'Folder', showInMenu: true },
+    meta: { title: '示例', icon: 'Grid', showInMenu: true },
     children: [
       {
-        path: 'example1',
+        path: 'Example1',
         name: 'Example1',
         component: () => import('@/views/Example1.vue'),
-        meta: { title: '示例1', icon: 'Document', showInMenu: true }
+        meta: { title: '01-基础配置', icon: 'PictureRounded', showInMenu: true }
+      },
+      {
+        path: 'Example2',
+        name: 'Example2',
+        component: () => import('@/views/Example2.vue'),
+        meta: { title: '02-viewer查看器', icon: 'PictureRounded', showInMenu: true }
       },
     ]
   }
