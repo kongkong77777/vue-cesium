@@ -3,6 +3,10 @@ import type { RouteRecordRaw } from 'vue-router'
 
 const routes: RouteRecordRaw[] = [
   {
+    path: '/',
+    redirect: '/home'
+  },
+  {
     path: '/home',
     name: 'Home',
     component: () => import('@/views/Home.vue'),
@@ -24,6 +28,12 @@ const routes: RouteRecordRaw[] = [
         name: 'Example2',
         component: () => import('@/views/Example2.vue'),
         meta: { title: '02-viewer查看器', icon: 'PictureRounded', showInMenu: true }
+      },
+      {
+        path: 'Example3',
+        name: 'Example3',
+        component: () => import('@/views/Example3.vue'),
+        meta: { title: '03-天空盒子', icon: 'PictureRounded', showInMenu: true }
       },
     ]
   }
