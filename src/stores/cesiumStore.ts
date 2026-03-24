@@ -20,7 +20,7 @@ export const useCesiumStore = defineStore('cesium', () => {
     Cesium.Camera.DEFAULT_VIEW_RECTANGLE = camera
 
     // 关闭不必要的组件
-    const isSimpleMode = ref(false)
+    const isSimpleMode = ref(true)
     const viewerOptions = computed(() => {
         if (isSimpleMode.value) {
             return {

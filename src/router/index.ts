@@ -47,6 +47,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example5.vue'),
         meta: { title: '05-添加地形', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example6',
+        name: 'Example6',
+        component: () => import('@/views/Example6.vue'),
+        meta: { title: '06-坐标系与数值转换', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]
