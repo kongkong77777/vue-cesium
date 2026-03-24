@@ -8,7 +8,6 @@
 import * as Cesium from 'cesium'
 import { onMounted, onUnmounted } from 'vue';
 import { useCesiumStore } from '@/stores';
-import { performServerHandshake } from 'http2';
 
 
 const cesiumStore = useCesiumStore()
@@ -68,7 +67,7 @@ onMounted(async () => {
             // 向左逆时针翻滚
             viewer.camera.twistLeft(Cesium.Math.toRadians(0.1))
         }else if (e.key=='h'){
-            // 享有顺时针翻滚
+            // 向右顺时针翻滚
             viewer.camera.twistRight(Cesium.Math.toRadians(0.1))
         }
     })

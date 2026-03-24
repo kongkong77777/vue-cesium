@@ -65,6 +65,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example8.vue'),
         meta: { title: '08-相机动画与动态交互', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example9',
+        name: 'Example9',
+        component: () => import('@/views/Example9.vue'),
+        meta: { title: '09-添加物体', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]
