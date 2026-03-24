@@ -53,6 +53,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example6.vue'),
         meta: { title: '06-坐标系与数值转换', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example7',
+        name: 'Example7',
+        component: () => import('@/views/Example7.vue'),
+        meta: { title: '07-相机基础设置', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]
