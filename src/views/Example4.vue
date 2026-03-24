@@ -6,7 +6,7 @@
 
 <script setup lang="ts">
 import * as Cesium from 'cesium'
-import { onMounted, onUnmounted } from 'vue';
+import {  onMounted, onUnmounted } from 'vue';
 import { useCesiumStore, useTianDiTuStore } from '@/stores';
 
 const cesiumStore = useCesiumStore()
@@ -14,6 +14,7 @@ const tiandituStore = useTianDiTuStore()
 const token = tiandituStore.token
 const tdtUrl = tiandituStore.tdtUrl
 let viewer: Cesium.Viewer | null = null
+
 
 onMounted(() => {
 
@@ -101,7 +102,7 @@ onMounted(() => {
             maximumLevel: 18,
         })
     )
-    
+
     // 设置图层的透明度
     layer.alpha = 0.5
 

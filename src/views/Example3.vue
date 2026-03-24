@@ -6,11 +6,12 @@
 
 <script setup lang="ts">
 import * as Cesium from 'cesium'
-import { onMounted, onUnmounted } from 'vue';
+import {  onMounted, onUnmounted } from 'vue';
 import { useCesiumStore } from '@/stores';
 
 const cesiumStore = useCesiumStore()
 let viewer: Cesium.Viewer | null = null
+
 
 onMounted(() => {
 
@@ -34,7 +35,7 @@ onMounted(() => {
         // 是否显示全屏按钮
         fullscreenButton: false,
         // 设置天空盒
-        skyBox : new Cesium.SkyBox({
+        skyBox: new Cesium.SkyBox({
             sources: {
                 positiveX: '/texture/sky/px.jpg',
                 negativeX: '/texture/sky/nx.jpg',

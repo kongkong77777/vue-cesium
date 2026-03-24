@@ -11,6 +11,8 @@ import { useCesiumStore } from '@/stores';
 
 const store = useCesiumStore()
 let viewer:Cesium.Viewer | null =  null
+
+
 onMounted(() => {
     const viewer = new Cesium.Viewer('cesiumContainer', {
         infoBox: false,

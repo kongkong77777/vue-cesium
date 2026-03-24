@@ -6,11 +6,12 @@
 
 <script setup lang="ts">
 import * as Cesium from 'cesium'
-import { onMounted, onUnmounted } from 'vue';
+import {  onMounted, onUnmounted } from 'vue';
 import { useCesiumStore } from '@/stores';
 
 const cesiumStore = useCesiumStore()
-let viewer : Cesium.Viewer | null = null
+let viewer: Cesium.Viewer | null = null
+
 
 onMounted(() => {
 
@@ -39,7 +40,7 @@ onMounted(() => {
 
 })
 onUnmounted(() => {
-    if(viewer){
+    if (viewer) {
         viewer.destroy()
         viewer = null
     }
