@@ -95,6 +95,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example13.vue'),
         meta: { title: '13-修改primitive颜色', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example14',
+        name: 'Example14',
+        component: () => import('@/views/Example14.vue'),
+        meta: { title: '14-与primitive和entity交互', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]

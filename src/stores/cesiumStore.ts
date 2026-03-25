@@ -27,7 +27,7 @@ export const useCesiumStore = defineStore('cesium', () => {
                 // 是否显示信息窗口
                 infoBox: false,
                 // 是否显示查询按钮
-                geocoder: false,
+                // geocoder: false,
                 // 是否显示home按钮
                 homeButton: false,
                 // 控制查看器的显示模式
