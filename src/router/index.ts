@@ -71,6 +71,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example9.vue'),
         meta: { title: '09-添加物体', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example10',
+        name: 'Example10',
+        component: () => import('@/views/Example10.vue'),
+        meta: { title: '10-3D模型添加与设置', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]
