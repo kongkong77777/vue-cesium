@@ -7,17 +7,17 @@ export const useCesiumStore = defineStore('cesium', () => {
     const token = import.meta.env.VITE_CESIUM_TOKEN
     Cesium.Ion.defaultAccessToken = token
     // 相机固定中国地区
-    // const camera = Cesium.Rectangle.fromDegrees(
-    //     // 西边的经度
-    //     89.5,
-    //     // 南边维度
-    //     20.4,
-    //     // 东边经度
-    //     110.4,
-    //     // 北边维度
-    //     61.2
-    // )
-    // Cesium.Camera.DEFAULT_VIEW_RECTANGLE = camera
+    const camera = Cesium.Rectangle.fromDegrees(
+        // 西边的经度
+        89.5,
+        // 南边维度
+        20.4,
+        // 东边经度
+        110.4,
+        // 北边维度
+        61.2
+    )
+    Cesium.Camera.DEFAULT_VIEW_RECTANGLE = camera
 
     // 关闭不必要的组件
     const isSimpleMode = ref(true)
@@ -70,7 +70,7 @@ export const useCesiumStore = defineStore('cesium', () => {
 
     return {
         token,
-        // camera,
+        camera,
         isSimpleMode,
         viewerOptions,
     }
