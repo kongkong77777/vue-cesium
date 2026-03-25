@@ -83,6 +83,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example11.vue'),
         meta: { title: '11-创建primitive元素', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example12',
+        name: 'Example12',
+        component: () => import('@/views/Example12.vue'),
+        meta: { title: '12-多个实体在同一个primitive', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]
