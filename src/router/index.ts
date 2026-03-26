@@ -107,6 +107,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example15.vue'),
         meta: { title: '15-设置entity材质', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example16',
+        name: 'Example16',
+        component: () => import('@/views/Example16.vue'),
+        meta: { title: '15-设置entity折线材质', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]
