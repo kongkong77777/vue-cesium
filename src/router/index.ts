@@ -125,6 +125,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example18.vue'),
         meta: { title: '18-primitive材质', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example19',
+        name: 'Example19',
+        component: () => import('@/views/Example19.vue'),
+        meta: { title: '19-GEOJSON数据展示和样式和修改', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]
