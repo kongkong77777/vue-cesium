@@ -131,6 +131,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example19.vue'),
         meta: { title: '19-GEOJSON数据展示和样式和修改', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example20',
+        name: 'Example20',
+        component: () => import('@/views/Example20.vue'),
+        meta: { title: '20-kml教据生成全球科学研究所地理标记', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]
