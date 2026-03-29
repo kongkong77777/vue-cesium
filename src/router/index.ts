@@ -137,6 +137,12 @@ const routes: RouteRecordRaw[] = [
         component: () => import('@/views/Example20.vue'),
         meta: { title: '20-kml教据生成全球科学研究所地理标记', icon: 'PictureRounded', showInMenu: true }
       },
+      {
+        path: 'Example21',
+        name: 'Example21',
+        component: () => import('@/views/Example21.vue'),
+        meta: { title: '21-kml教据生成全球科学研究所地理标记', icon: 'PictureRounded', showInMenu: true }
+      },
     ]
   }
 ]
