@@ -141,7 +141,13 @@ const routes: RouteRecordRaw[] = [
         path: 'Example21',
         name: 'Example21',
         component: () => import('@/views/Example21.vue'),
-        meta: { title: '21-kml教据生成全球科学研究所地理标记', icon: 'PictureRounded', showInMenu: true }
+        meta: { title: '21-3DTiles与性能监控', icon: 'PictureRounded', showInMenu: true }
+      },
+      {
+        path: 'Example22',
+        name: 'Example22',
+        component: () => import('@/views/Example22.vue'),
+        meta: { title: '22-设置3DTiles样式', icon: 'PictureRounded', showInMenu: true }
       },
     ]
   }
